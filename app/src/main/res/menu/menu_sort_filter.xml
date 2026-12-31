@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/show_all"
+        android:title="Show All" />
+
+    <item
+        android:id="@+id/sort_title"
+        android:title="Sort by Title" />
+
+    <item
+        android:id="@+id/sort_date"
+        android:title="Sort by Publish Time" />
+
+    <item
+        android:id="@+id/sort_channel"
+        android:title="Sort by Channel" />
+
+    <item android:title="Filter by Upload Date">
+        <menu>
+
+            <item
+                android:id="@+id/filter_24h"
+                android:title="Last 24 Hours" />
+
+            <item
+                android:id="@+id/filter_week"
+                android:title="Last Week" />
+
+            <item
+                android:id="@+id/filter_month"
+                android:title="Last Month" />
+
+        </menu>
+    </item>
+
+</menu>
